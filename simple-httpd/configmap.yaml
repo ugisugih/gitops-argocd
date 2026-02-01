@@ -2,6 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: httpd-html
+  namespace: default
 data:
   index.html: |
     Ini tampilan dari HTTPD dan nama saya Sugih
